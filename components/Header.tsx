@@ -30,7 +30,7 @@ const Header: React.FC<HeaderProps> = ({ onNavigateHome }) => {
               <img 
                 src="https://i.postimg.cc/mrHLSfx7/final-01.png" 
                 alt="Smart Media Logo" 
-                className={`transition-all duration-300 ${isScrolled ? 'h-14' : 'h-16'}`}
+                className={`transition-all duration-300 ${isScrolled ? 'h-[75px]' : 'h-[95px]'}`}
               />
             </button>
           </div>
