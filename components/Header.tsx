@@ -24,14 +24,14 @@ const Header: React.FC<HeaderProps> = ({ onNavigateHome }) => {
 
   return (
     <header className={`bg-white sticky top-0 z-50 transition-shadow duration-300 ${isScrolled ? 'shadow-lg' : 'shadow-md'}`}>
-      <div className={`container mx-auto px-6 transition-all duration-300 ${isScrolled ? 'py-1' : 'py-2'}`}>
+      <div className={`container mx-auto px-6 transition-all duration-300 ${isScrolled ? 'py-0.5' : 'py-1'}`}>
         <div className="flex items-center justify-between">
           <div>
             <button onClick={onNavigateHome} aria-label="Go to homepage">
               <img 
                 src={logo} 
                 alt="Smart Media Logo" 
-                className={`transition-all duration-300 ${isScrolled ? 'h-[58px]' : 'h-[72px]'}`}
+                className={`transition-all duration-300 ${isScrolled ? 'h-[63px]' : 'h-[78px]'}`}
               />
             </button>
           </div>
