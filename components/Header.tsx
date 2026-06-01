@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import logo from '../logo.png';
 
 interface HeaderProps {
   onNavigateHome: () => void;
@@ -28,7 +29,7 @@ const Header: React.FC<HeaderProps> = ({ onNavigateHome }) => {
           <div>
             <button onClick={onNavigateHome} aria-label="Go to homepage">
               <img 
-                src="https://i.postimg.cc/mrHLSfx7/final-01.png" 
+                src={logo} 
                 alt="Smart Media Logo" 
                 className={`transition-all duration-300 ${isScrolled ? 'h-[75px]' : 'h-[95px]'}`}
               />
